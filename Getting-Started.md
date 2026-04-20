@@ -46,6 +46,9 @@ Many features require a **RetroAchievements Web API key**. Without it, features 
 2. Go to **Settings → Keys** (or visit `retroachievements.org/settings`)
 3. Copy your **Web API Key**
 
+![alt]
+(<img width="893" height="323" alt="image" src="https://github.com/user-attachments/assets/5c796a89-cffb-4185-925a-b92912afa708" />)
+
 ### How to paste it in RA Toolkit
 
 4. On the same Settings page, scroll down to the **RA Toolkit** card
