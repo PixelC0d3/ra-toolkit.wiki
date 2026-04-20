@@ -29,6 +29,9 @@ The Player Insights Dashboard is injected on every user profile page. It provide
 
 <img width="734" height="428" alt="image" src="https://github.com/user-attachments/assets/21cff4dc-cb4e-4e73-80cc-aa41556eb676" />
 
+### Mastered vs Beaten · consoles with progress:
+
+<img width="742" height="228" alt="image" src="https://github.com/user-attachments/assets/2fb15661-b3dc-4b2b-8ada-8587c930a370" />
 
 ###  Activity Timeline 📅
 
