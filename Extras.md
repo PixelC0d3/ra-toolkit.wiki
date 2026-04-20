@@ -4,6 +4,7 @@
 
 When enabled, the game's in-game screenshot is used as a **blurred background** behind the page content.
 
+
 - Combined with the **glass effect**, it gives game pages a unique visual style
 - Toggle both options in [Settings](Settings-Panel):
   - **Enable custom game page background** (default: On)
