@@ -33,9 +33,24 @@ The Player Insights Dashboard is injected on every user profile page. It provide
 
 <img width="742" height="228" alt="image" src="https://github.com/user-attachments/assets/2fb15661-b3dc-4b2b-8ada-8587c930a370" />
 
-###  Activity Timeline 📅
+###  Activity Timeline (Last 365 Days) 📅
 
 A full GitHub-style heatmap. See the [[Activity Timeline]] page for details.
+### All Activity: 
+
+<img width="1024" height="367" alt="image" src="https://github.com/user-attachments/assets/0d2eb26d-b210-4543-91a9-c7bf60617c18" />
+
+### Achievements Activity: 
+
+<img width="1035" height="282" alt="image" src="https://github.com/user-attachments/assets/7a4e08b9-cf85-4ab8-8150-054c42575514" />
+
+### Mastered Activity: 
+
+<img width="1066" height="269" alt="image" src="https://github.com/user-attachments/assets/4b058360-5d93-4e50-89bd-37619cf3a944" />
+
+### Beaten Activity: 
+
+<img width="1052" height="288" alt="image" src="https://github.com/user-attachments/assets/a478e3ba-3e61-44c7-99e8-b21472050583" />
 
 ###  Stats Cards (4 cards in a row)
 
