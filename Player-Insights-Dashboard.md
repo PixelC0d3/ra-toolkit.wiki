@@ -4,12 +4,18 @@
 >
 > **Requires:** [RA API Key](Getting-Started#step-3--set-up-your-api-key)
 
-<img width="772" height="425" alt="image" src="https://github.com/user-attachments/assets/6e2ebd41-bcfb-4093-81af-adbf971db7a2" />
+## Modules
 
 
 ## Overview
 
 The Player Insights Dashboard is injected on every user profile page. It provides detailed analytics about the player's gaming activity, streaks, rarest achievements, and progress.
+
+### User Stats:
+
+<img width="772" height="425" alt="image" src="https://github.com/user-attachments/assets/6e2ebd41-bcfb-4093-81af-adbf971db7a2" />
+
+### Progression Status:
 
 <img width="769" height="436" alt="image" src="https://github.com/user-attachments/assets/7e417be1-3f40-4f54-a55f-8e9cdd27e8b3" />
 
@@ -24,13 +30,11 @@ The Player Insights Dashboard is injected on every user profile page. It provide
 <img width="734" height="428" alt="image" src="https://github.com/user-attachments/assets/21cff4dc-cb4e-4e73-80cc-aa41556eb676" />
 
 
-## Modules
-
-### 1. Activity Timeline 📅
+###  Activity Timeline 📅
 
 A full GitHub-style heatmap. See the [[Activity Timeline]] page for details.
 
-### 2. Stats Cards (4 cards in a row)
+###  Stats Cards (4 cards in a row)
 
 | Card | Description |
 |------|-------------|
@@ -39,7 +43,7 @@ A full GitHub-style heatmap. See the [[Activity Timeline]] page for details.
 | **Mastery Rate** | Percentage of played games that are mastered (blue) |
 | **Points & Rank** | Total points earned and site ranking (purple) |
 
-### 3. Almost There 🎯
+### Almost There 🎯
 
 Shows up to **5 games closest to 100% completion** (must be ≥50% done).
 
@@ -51,7 +55,7 @@ Each entry shows:
 
 > **Tip:** Use this to find which games you're closest to mastering!
 
-### 4. Streak Tracker 🔥
+### Streak Tracker 🔥
 
 Tracks daily achievement-earning consistency over the past **365 days**:
 
@@ -62,7 +66,7 @@ Tracks daily achievement-earning consistency over the past **365 days**:
 | **Active Days** | Total number of days with at least one achievement |
 | **Total Achievements** | Sum of all achievements earned (365 days) |
 
-### 5. Rarest Achievements 💎
+### Rarest Achievements 💎
 
 Your **top 5 rarest achievements** (sorted by TrueRatio, descending):
 
