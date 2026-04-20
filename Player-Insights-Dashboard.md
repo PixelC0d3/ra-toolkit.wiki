@@ -4,9 +4,25 @@
 >
 > **Requires:** [RA API Key](Getting-Started#step-3--set-up-your-api-key)
 
+<img width="772" height="425" alt="image" src="https://github.com/user-attachments/assets/6e2ebd41-bcfb-4093-81af-adbf971db7a2" />
+
+
 ## Overview
 
 The Player Insights Dashboard is injected on every user profile page. It provides detailed analytics about the player's gaming activity, streaks, rarest achievements, and progress.
+
+<img width="769" height="436" alt="image" src="https://github.com/user-attachments/assets/7e417be1-3f40-4f54-a55f-8e9cdd27e8b3" />
+
+## Games by console
+
+### Animated Bubbles:
+
+<img width="733" height="441" alt="image" src="https://github.com/user-attachments/assets/b1bf1999-11c0-4588-b8cb-4ee561a81c53" />
+
+### Proportional Size:
+
+<img width="734" height="428" alt="image" src="https://github.com/user-attachments/assets/21cff4dc-cb4e-4e73-80cc-aa41556eb676" />
+
 
 ## Modules
 
