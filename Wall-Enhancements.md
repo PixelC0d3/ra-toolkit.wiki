@@ -4,6 +4,8 @@
 
 ## 1. URL Linkify
 
+<img width="966" height="611" alt="image" src="https://github.com/user-attachments/assets/616ae7fc-6e08-45b1-a0a2-ec6d669ebd9b" />
+
 Plain text URLs posted in wall comments are automatically converted into **clickable links**.
 
 - Links are highlighted in your [accent color](Settings-Panel)
